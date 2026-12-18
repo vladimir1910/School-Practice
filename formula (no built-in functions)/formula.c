@@ -9,7 +9,7 @@ int main(){
     if(abs<0){
         abs*= -1;
     }
-    min = (0.2*a*b < a) ? 0.2*a*b : a;
+    min = (0.2*a*b <     a) ? 0.2*a*b : a;
     max = (a > a*b) ? a : a*b;
     de = min + max*max;
     if (de == 0)
