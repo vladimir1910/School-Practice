@@ -7,15 +7,15 @@ int main(){
         {
             brA++;
         }
-        if (word!=' ')
+        if (word != ' ' && word != '\n')
         {
             brLetter++;
 
         }
-        else if(word==' ' || word == "\n"){
+        else if(word==' ' || word == '\n'){
             if (brA >= 2)
             {
-                printf("%d",brLetter);
+                printf("%d\n",brLetter);
             }        
             brA =0;
             brLetter=0;
