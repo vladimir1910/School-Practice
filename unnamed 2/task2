@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main(){
+    int word,brA=0,brLetter=0;
+    printf("Unesi slovo");
+    while((word = getchar())!= EOF) {
+        if (word == 'a' || word == 'A')
+        {
+            brA++;
+        }
+        if (word!=' ')
+        {
+            brLetter++;
+
+        }
+        else if(word==' ' || word == "\n"){
+            if (brA >= 2)
+            {
+                printf("%d",brLetter);
+            }        
+            brA =0;
+            brLetter=0;
+            
+        }        
+    }
+    if (brLetter > 0 && brA >= 2) {
+        printf("Duzina reci: %d\n", brLetter);
+    }
+}
